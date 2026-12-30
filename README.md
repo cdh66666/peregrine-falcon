@@ -4,7 +4,17 @@
 
 [下载 Fusion 可动装配体](../../raw/main/V18/Falcon-V18-Motion.f3d) · [安装与验证](V18/安装与验证.md) · [零件目录](V18/) · [测试记录](tests/)
 
-![V18 全展](preview/final.png)
+![V18 双翼从全展收至 63° 再展开](preview/wing.gif)
+
+## 看机构怎么动
+
+| 右侧连杆 · 隐去外壳和翼面 | 尾轮转向 · 从底部看 |
+|---|---|
+| ![连杆运动](preview/link.gif) | ![尾轮转向](preview/wheel.gif) |
+| **水平尾翼 · 俯仰** | **垂直方向舵 · 偏航** |
+| ![尾翼俯仰](preview/pitch.gif) | ![方向舵偏航](preview/yaw.gif) |
+
+动画由 V18 装配网格和关节轨迹生成，角标显示驱动角度。局部视图隐藏了遮挡件，播放速度仅用于演示。[全展静态图](preview/final.png) · [侧视图](preview/profile.png)
 
 ## 在 Fusion 中试转
 
